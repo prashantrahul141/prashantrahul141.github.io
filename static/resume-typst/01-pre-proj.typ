@@ -3,9 +3,9 @@
   x: 0.6in,
   y: 0.6in,
 ))
-#set text(font: "Latin Modern Roman")
+#set text(font: "Latin Modern Roman", size: 0.98em)
 #let linkcolor = rgb("1155CC")
-#show link: set text(fill: linkcolor, size: 0.95em, font: "Latin Modern Mono")
+#show link: set text(fill: linkcolor, size: 0.98em, font: "Latin Modern Mono")
 #set par(
   leading: 0.65em,
   spacing: 0.70em,
@@ -23,9 +23,9 @@
 
 // ---------- helpers ----------
 #let section(title) = [
-  #v(0.4em)
+  #v(0.3em)
   #text(
-    size: 1.25em,
+    size: 1.22em,
     weight: "semibold",
   )[#title]
   #v(-0.1em)
@@ -91,10 +91,22 @@
 // --------- work ----------
 #section("Work experience")
 #work_entry(
+  "Texas Instruments",
+  "Bengaluru",
+  "Onsite",
+  "Nov 2026 – present",
+  "Software Engineer Intern",
+  [
+  ],
+)
+
+#list_vspace
+
+#work_entry(
   "TinkerBloX",
   "Coimbatore",
   "Remote",
-  "Aug 2026 – present",
+  "Aug 2026 – Nov 2026",
   "Research and Development System Engineer",
   [
     #list(tight: true, indent: 10pt)[
