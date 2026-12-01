@@ -7,6 +7,8 @@
     <meta name="base" content="{{ config.base_url }}">
     <meta name="darkreader-lock">
 
+    <meta property="og:site_name" content="~/prashant" />
+
     {# Site title #}
     {% set current_path = current_path | default(value="/") %}
     {% if current_path == "/" %}
@@ -35,6 +37,9 @@
 
     {% if page.extra.image %}
         <meta property="og:image" content="{{ config.base_url }}{{ page.extra.image }}" />
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta name="twitter:card" content="summary_large_image" />
     {% elif config.extra.remote_logo_image %}
         <meta property="og:image" content="{{ config.base_url }} {{ config.extra.remote_logo_image }}" />
     {% endif %}
