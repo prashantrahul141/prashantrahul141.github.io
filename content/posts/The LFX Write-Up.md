@@ -1,9 +1,9 @@
 +++
 title = "The LFX Write-Up"
-date = 2026-11-05
+date = 2026-12-01
 word_count = false
 description = "My experience and the patches I sent as a mentee for the LFX Linux kernel, Summer 2026"
-draft = true
+draft = false
 
 [extra]
 read_time = true
@@ -268,7 +268,7 @@ sound like a weird choice, and by today's standards it kind of is. But the
 kernel isn't built by a single company or a single team. Thousands of people
 from many different companies and countries work on it, so everyone needs a
 common ground, the bare minimum that anyone can use to collaborate and get
-work done. And that's where plain text emails comes in. The kernel is also one
+work done. And that's where plain text email comes in. The kernel is also one
 of the largest software projects developed collaboratively anywhere.
 
 ```zsh
@@ -325,7 +325,7 @@ and I ended up doing it. I fixed `panic()` calls in the Octeon driver,
 fixed a memory leak in the mt7921 wifi driver, and cleaned up probe error
 handling in a couple of IIO drivers.
 
-I learned is that kernel work is mostly about small, careful changes. A fix
+Once thing I learned is that kernel work is mostly about small, careful changes. A fix
 can be one line, like the mt76 leak, but you still have to understand who
 owns what and what happens on the error path. I also learned how to split
 a change into small patches, and that review feedback makes a patch better.

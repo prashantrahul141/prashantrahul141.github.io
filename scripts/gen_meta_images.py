@@ -8,7 +8,7 @@ import sys
 
 from poisson_disc import PoissonDisc
 
-from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance
+from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 
 IMG_WIDTH, IMG_HEIGHT = 1200, 630
 
